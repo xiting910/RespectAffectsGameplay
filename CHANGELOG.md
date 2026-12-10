@@ -35,6 +35,7 @@
 - **`.github/dependabot.yml`**: NuGet 与 GitHub Actions 依赖更新检查改为每周一次、每周六 08:00 (Asia/Shanghai)
 - **`.gitignore`**: 重新加入 `.vscode/` 忽略规则
 - **`.editorconfig`**: 移除 `.csproj`/`.props`/`.slnx`、`.json`、`.yml` 各节中的 `tab_width = 2`, 这些节仅保留 `indent_size = 2`
+- **`.github/workflows/dependabot-auto-merge.yml`**: 移除 `gh pr update-branch` 步骤, 自动合并流程只保留 approve 与启用 auto-merge
 
 ---
 
